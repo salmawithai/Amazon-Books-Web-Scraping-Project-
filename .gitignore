@@ -1,0 +1,24 @@
+﻿# API keys and secrets
+.env
+.env.*
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Editor settings
+.vscode/
+
+# Log files
+*.log
+
+# Local backup and empty notebooks
+amazon2_backup.ipynb
+Untitled.ipynb
